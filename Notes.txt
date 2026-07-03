@@ -1,0 +1,7 @@
+-----------------General Notes----------------
+-----------------02-06-26---------------------
+
+To set key bindings: 
+i. Press ctrl + k release and then press ctrl + s.
+ii. Then a pop up window appears and search for the task that you want to bind.
+iii. Hover over the task and you will find an edit option and do whatever it asks. he

@@ -1,0 +1,39 @@
+------------------02-06-26----------------
+
+Recursuion is just a function calling itself until a base condition is met.
+
+Every recursive function has three things : 
+        ->Base case
+        ->A change(increment / decrement / any other)
+        ->A call for itself
+
+For optimal approach it is better to dry run the code for some sample input and then check whether anything is recomputed more than once. I so you can store that and then use later when required
+
+Backtracting is simply just performing the operations of the current call after the later calls are executed.
+
+-----------------03-06-26-------------------
+--LeetCode question 8 myAtoi()--
+
+Handled all the test cases.
+Considered edge cases which are the inputs subject to upper and lower bounds of constraints.
+Make use of long and long long int when dealing with the overflow.
+Always keep in mind of the large size inputs.
+
+--LeetCode question 50 myPow()--
+
+This i have not solved on my own but i have known a new pattern BINARY EXPONENTIATION in which we try to reduce the problem size by half at every step similar to binary search and merge sort. In this problem at each and every step we try to calculate half power and multiply it twice accordingly (i.e checking odd and even). 
+
+By this method we achieve 100% beats(0 ms runtime). But to get the similar beats for space too we need to follow the iterative version instead of recursive version.
+
+We can learn that we should always try to minimize the steps to solve the problem my doing some math.
+
+The output may be same but we must try to get the output in minimum steps possible. 
+
+This pattern can be used when we see that the steps are being repeated or we see a kind of repeated multiplication or the calculted half value can be used to get the total value.
+
+---------05-06-26---------
+
+Used a variation of the pattern Binary exponentiation - Modular binary exponentiation
+
+Used this result - (a.b) % m = ((a % m).(b % m)) % m
+Can be verified using a = pm + x && b = qm + y

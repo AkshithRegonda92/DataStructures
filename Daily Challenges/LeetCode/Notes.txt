@@ -1,0 +1,18 @@
+// LeetCode 3286 Date : 02-07-26
+
+The logic that I used in this problem is : I found the shortest distance from the given source to destination by considering the distance scheme as follows,
+
+													Current cell value         Next cell value        Distance(or wt)
+															0                          0                    0
+															0                          1                    1
+															1                          0                    0
+															1                          1                    1
+
+*Zoomout in vscode for better table view
+
+Add 1 later to every vertex's dist if the souce cell value is one.
+
+Then check if that dist[destination] is less than health and return accordingly.
+
+As the weights were only 0 and 1 instead of using a priority queue we use deque and push to the front if the wt is 0 else push to the back. This reduces computational steps.
+
