@@ -1,3 +1,5 @@
+----------------------------Individual problem notes------------------------------
+
 // LeetCode 3286 Date : 02-07-26
 
 The logic that I used in this problem is : I found the shortest distance from the given source to destination by considering the distance scheme as follows,
@@ -16,3 +18,20 @@ Then check if that dist[destination] is less than health and return accordingly.
 
 As the weights were only 0 and 1 instead of using a priority queue we use deque and push to the front if the wt is 0 else push to the back. This reduces computational steps.
 
+//LeetCode 3518
+
+The logic used is build the  result string letter by letter. At every position iterate over 26 letters and calculate the total permutations if the letter is placed in that position. If those permutations are greater than given k place it otherwise try the other letters.
+
+The main challenge of the question is calculating the permutations because of the memory issue.
+
+---------------------------General Notes------------------------------------
+
+Math Formulae or Concept - 
+
+Calculating ncr - iterate from 1 to r and calculate the multiplication value of ans * (n-r+i)/i starting with ans = 1.
+
+Calculating permutations - (n!)/(n1!*n2!*n3*!.....) && n1 + n2 + n3 + ..... = n
+Then it can be calculated as ncn1 * ncn2 * ncn3 * ........
+
+Modulo techniques - (a*b)%mod = ((a%mod) * (b%mod))%mod;
+					
