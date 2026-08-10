@@ -24,6 +24,18 @@ The logic used is build the  result string letter by letter. At every position i
 
 The main challenge of the question is calculating the permutations because of the memory issue.
 
+//LeetCode 1510
+
+Link  - https://leetcode.com/problems/stone-game-iv/description/?envType=daily-question&envId=2026-08-10
+
+Notes - In this problem the helper function represents,whether the player who starts the game will win or not?
+
+	   While staying at the currennt state we explore all the possible states for the next player and if in any one of them the next player losses we grab that move and win the game .
+
+	   Initially I wrote the same function but i concentrated  on using p1 and p2 variables and searched for a best move among the possible ones for the present player but did not think of the other player.
+
+	   Learnings : It is definitely important to know what the function represents in recursion.
+
 ---------------------------General Notes------------------------------------
 
 Math Formulae or Concept - 
