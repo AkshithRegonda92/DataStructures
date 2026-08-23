@@ -1,0 +1,21 @@
+Date: 23-08-2026
+Rank-8660/46224
+Score-12pts
+
+-------------------New Learnings-----------------------
+1.To convert the ASCII value into a bit string we use bitset<stringLength> var_name(char_to_be_converted).
+    This creates a variable with var_name and contains the ascii value in binary format which is a number but not a string.
+    To convert this into the string we again use var_name.to_string().
+
+2.Nothing New
+
+3.Calculating distinct prime factors-
+    (i) let n be any number, start with i = 2; and loop until i*i <= n(and this changes in the loop)
+
+    if(n%i == 0) add i to the factors and while n%i==0 n /= i;
+
+    The final vector contains all distinct prime factors in ascending order.
+
+    (ii) In leetcode if you want to calculate something same for all the test case and store the same result use static.
+
+    (iii) For a subarray problem first try sliding window(optimized) ,if it can not be solved using that try divide and conquer(TC more than sliding window).
