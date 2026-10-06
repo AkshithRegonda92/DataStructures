@@ -1,0 +1,13 @@
+C.
+Did not solve this but the solution is interesting
+
+We want the final string to contain 000...111....
+So we must choose a boundary where the transition happens from 0->1 such that the cost is minimized.
+
+First we count all zeroes.
+If the first char is zero the the count itself is the answer.
+Else we put the boundary at every i and check number of 1 in the left and number of zeroes in the right.Then we consider minimum among all the cases.
+
+Learnings: Do not depend only on the question description and start solving.Observe the final answer also.
+
+And if you think you can solve it using greedy you must prove that it works well in every case.
