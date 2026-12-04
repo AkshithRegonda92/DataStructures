@@ -2,7 +2,7 @@
 using namespace std;
 
 //This works for both positive and negatives
-//But it is not the optimal solution for thr positives
+//But it is not the optimal solution for the positives
 
 //TC: O(nlogn) for ordered map and O(n^2) for unordered map in the worst case.
 //SC: O(n)
