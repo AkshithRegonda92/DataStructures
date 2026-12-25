@@ -1,0 +1,101 @@
+0000
+3 0
+ooo
+3 1
+ooo
+3 2
+ooo
+3 3
+ooo
+3 0
+woo
+3 1
+woo
+3 2
+woo
+3 3
+woo
+3 0
+loo
+3 1
+loo
+3 2
+loo
+3 3
+loo
+3 0
+coo
+3 1
+soo
+3 2
+doo
+3 3
+xoo
+3 0
+owo
+3 1
+owo
+3 2
+owo
+3 3
+owo
+3 0
+wwo
+3 1
+wwo
+3 2
+wwo
+3 3
+wwo
+3 0
+lwo
+3 1
+lwo
+3 2
+lwo
+3 3
+lwo
+3 0
+jwo
+3 1
+nwo
+3 2
+kwo
+3 3
+swo
+3 0
+olo
+3 1
+olo
+3 2
+olo
+3 3
+olo
+3 0
+wlo
+3 1
+wlo
+3 2
+wlo
+3 3
+wlo
+3 0
+llo
+3 1
+llo
+3 2
+llo
+3 3
+llo
+3 0
+plo
+3 1
+slo
+3 2
+clo
+3 3
+hlo
+3 0
+ogo
+3 1
+oao
